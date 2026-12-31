@@ -1,0 +1,1 @@
+ALTER TABLE `character_lineups` ADD `is_public` integer DEFAULT false NOT NULL;

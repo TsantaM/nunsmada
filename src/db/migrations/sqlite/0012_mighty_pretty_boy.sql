@@ -1,0 +1,1 @@
+ALTER TABLE `tournaments` ADD `round_robin_rounds` integer;
